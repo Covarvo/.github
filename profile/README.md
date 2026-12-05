@@ -1,11 +1,20 @@
 # Covarvo
 
-We build software for people who research stocks and manage their own portfolios. In Covarvo, you can open a company’s financials, see where it ranks against its peers, and try a change in a paper portfolio before putting money behind it.
+Covarvo builds investment research software. Our goal is to make the reasoning behind a portfolio decision clear enough for an investor to examine it for themselves. A company can report strong earnings while its cash flow weakens. A stock can rise for months and still rank below its peers. We bring those signals together and show how each contributes to the decision.
 
-Our portfolio strategy, **Covox L Max**, looks for companies with price momentum, profits backed by operating cash flow, and a strong balance sheet. By default, it selects five companies. The app shows what you already own, what the strategy would buy or sell, and how much cash you’d have left.
+Our work spans quantitative research and Covarvo for Mac. In our research, we trace a decision back to the prices and filings available on the day it was made. In the app, an investor can follow that same line of inquiry through a company’s financials, compare its ranking with other candidates, and see what a proposed change would mean for the cash and holdings in a paper portfolio.
 
-### How often is it worth trading?
+## The L Max study
 
-We tested two review schedules for an experimental intraday strategy over the same 22 trading sessions. With trading costs set to zero, checking positions every 30 minutes produced a smaller loss than checking every two hours. Charging just five cents per $100 bought or sold reversed the result. The faster schedule lost 8.97% over the period. The slower one lost 6.44%.
+L Max ranks companies using three signals. Price momentum accounts for 50% of the score, profitability and operating cash flow together account for 30%, and balance-sheet strength accounts for 20%. The strategy selects five distinct companies. Our published simulation follows the portfolio alongside QQQ and SPY over the same 75 months.
 
-![Historical simulation comparing portfolio returns at three trading costs. At zero cost the 30-minute and two-hour schedules returned −2.03% and −3.60%. At 0.05% per side they returned −8.97% and −6.44%, and at 0.10% they returned −15.42% and −9.21%.](https://raw.githubusercontent.com/Covarvo/.github/main/profile/images/review-frequency.png)
+**Growth of $10,000** · Historical simulation, January 2020 through April 2026
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Covarvo/.github/main/profile/images/l-max-dark.svg">
+  <img alt="Simulated month-end balances from January 2020 to April 2026. Each portfolio starts at $10,000. L Max ends at $65,569, QQQ at $31,124, and SPY at $23,596." src="https://raw.githubusercontent.com/Covarvo/.github/main/profile/images/l-max-light.svg">
+</picture>
+
+From its November 2021 peak to June 2022, L Max lost 20.44% on a month-end basis. It recovered that peak in May 2023. The research explorer shows each monthly balance and lets you switch to drawdown to inspect that period. [Explore the study](https://covarvo.com/docs/#explorer) · [Download the monthly data](https://covarvo.com/launch-assets/monthly-balances.csv)
+
+[Covarvo for Mac](https://covarvo.com/)
